@@ -20,9 +20,7 @@
   <a href="https://perilock.com/help">Help</a>
 </p>
 
----
 
-PeriLock is the new name of TidySender.
 
 ## What it does
 
